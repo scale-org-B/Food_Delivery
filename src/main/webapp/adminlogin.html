@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Login</title>
+
+<style>
+body{
+    font-family: Arial;
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    width:300px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+input, select{
+    width:100%;
+    padding:8px;
+    margin:8px 0;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    background:#667eea;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+    <h2>Login</h2>
+
+    <form action="adminLogin" method="post">
+
+        Username
+        <input type="text" name="username" required>
+
+        Password
+        <input type="password" name="password" required>
+
+        Role
+        <select name="role" required>
+            <option value="">Select Role</option>
+            <option value="super_admin">Super Admin</option>
+            <option value="restaurant_admin">Restaurant Admin</option>
+            <option value="customer">Customer</option>
+        </select>
+
+        <button type="submit">Login</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

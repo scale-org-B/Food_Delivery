@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: food-delivery-app
+    env: docker
+    region: ohio
+    plan: free
+    branch: main
+    dockerContext: .
+    healthCheckPath: /
+    envVars:
+      - key: DB_URL
+        fromDatabase:
+          name: food-delivery-db
+          property: connectionString
+      - key: DB_USER
+        fromDatabase:
+          name: food-delivery-db
+          property: user
+      - key: DB_PASSWORD
+        fromDatabase:
+          name: food-delivery-db
+          property: password
+
+databases:
+  - name: food-delivery-db
+    databaseName: food_del
+    user: food_del_user
+    plan: free
+    region: ohio

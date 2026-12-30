@@ -1,0 +1,6 @@
+﻿Using CATALINA_BASE:   "c:\Users\VAIBHAVA\eclipse-workspace\.metadata\.plugins\org.eclipse.wst.server.core\tmp0"
+Using CATALINA_HOME:   "D:\softwares\apache-tomcat-10.1.50-windows-x64\apache-tomcat-10.1.50"
+Using CATALINA_TMPDIR: "c:\Users\VAIBHAVA\eclipse-workspace\.metadata\.plugins\org.eclipse.wst.server.core\tmp0\temp"
+Using JRE_HOME:        "C:\Program Files\Eclipse Adoptium\jdk-17.0.15.6-hotspot\"
+Using CLASSPATH:       "D:\softwares\apache-tomcat-10.1.50-windows-x64\apache-tomcat-10.1.50\bin\bootstrap.jar;D:\softwares\apache-tomcat-10.1.50-windows-x64\apache-tomcat-10.1.50\bin\tomcat-juli.jar"
+Using CATALINA_OPTS:   ""
